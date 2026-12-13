@@ -1,0 +1,368 @@
+{
+  "level_1": [
+    {
+      "id": 1,
+      "question": "Perubahan wujud benda cair menjadi gas atau uap air ketika dipanaskan disebut...",
+      "options": [
+        "Membeku",
+        "Mencair",
+        "Menguap",
+        "Mengembun"
+      ],
+      "answer": "Menguap",
+      "explanation": "Menguap adalah perubahan wujud zat dari cair menjadi gas akibat menyerap energi panas."
+    },
+    {
+      "id": 2,
+      "question": "Sebuah persegi memiliki panjang sisi 6 cm. Berapakah keliling persegi tersebut?",
+      "options": [
+        "12 cm",
+        "18 cm",
+        "24 cm",
+        "36 cm"
+      ],
+      "answer": "24 cm",
+      "explanation": "Keliling persegi dihitung dengan rumus 4 x sisi, sehingga 4 x 6 cm = 24 cm."
+    },
+    {
+      "id": 3,
+      "question": "Bagian tumbuhan yang berfungsi utama menyerap air dan unsur hara dari dalam tanah adalah...",
+      "options": [
+        "Daun",
+        "Batang",
+        "Akar",
+        "Bunga"
+      ],
+      "answer": "Akar",
+      "explanation": "Akar tumbuh di dalam tanah untuk menopang tumbuhan sekaligus menyerap air dan mineral."
+    },
+    {
+      "id": 4,
+      "question": "Perangkat keras komputer yang digunakan untuk menggerakkan kursor dan memilih menu di layar adalah...",
+      "options": [
+        "Monitor",
+        "Mouse",
+        "Printer",
+        "Speaker"
+      ],
+      "answer": "Mouse",
+      "explanation": "Mouse adalah perangkat input penunjuk (pointing device) untuk mengarahkan kursor dan melakukan klik."
+    },
+    {
+      "id": 5,
+      "question": "Besar sudut yang membentuk sudut siku-siku adalah...",
+      "options": [
+        "45 derajat",
+        "90 derajat",
+        "180 derajat",
+        "360 derajat"
+      ],
+      "answer": "90 derajat",
+      "explanation": "Sudut siku-siku terbentuk dari dua garis yang saling tegak lurus dengan besar tepat 90 derajat."
+    }
+  ],
+  "level_2": [
+    {
+      "id": 1,
+      "question": "Seorang pelari menempuh jarak 1.500 meter dalam waktu 5 menit. Berapakah kecepatan rata-ratanya dalam satuan meter per detik (m/s)?",
+      "options": [
+        "3 m/s",
+        "5 m/s",
+        "10 m/s",
+        "300 m/s"
+      ],
+      "answer": "5 m/s",
+      "explanation": "Ubah waktu ke detik: 5 menit = 5 x 60 = 300 detik. Kecepatan = jarak / waktu = 1.500 / 300 = 5 m/s."
+    },
+    {
+      "id": 2,
+      "question": "Tiga lampu identik disusun secara paralel pada sumber tegangan. Jika salah satu lampu putus, apa yang terjadi pada dua lampu lainnya?",
+      "options": [
+        "Keduanya ikut padam",
+        "Tetap menyala dengan terang yang sama",
+        "Menyala lebih redup lalu padam",
+        "Hanya satu lampu yang menyala"
+      ],
+      "answer": "Tetap menyala dengan terang yang sama",
+      "explanation": "Pada rangkaian paralel, tiap cabang memiliki jalur arus terpisah langsung ke sumber tegangan sehingga lampu lain tetap menyala normal."
+    },
+    {
+      "id": 3,
+      "question": "Harga sebuah buku adalah Rp80.000. Toko memberi diskon 25%, lalu potongan tambahan 10% dari harga setelah diskon pertama. Berapa harga akhir buku tersebut?",
+      "options": [
+        "Rp52.000",
+        "Rp54.000",
+        "Rp56.000",
+        "Rp60.000"
+      ],
+      "answer": "Rp54.000",
+      "explanation": "Diskon 25% membuat harga menjadi 75% x 80.000 = Rp60.000. Diskon tambahan 10% membuat harga akhir 90% x 60.000 = Rp54.000."
+    },
+    {
+      "id": 4,
+      "question": "Umur Ani 4 tahun lebih tua dari Budi. Jika jumlah umur mereka berdua saat ini adalah 28 tahun, berapakah umur Budi?",
+      "options": [
+        "10 tahun",
+        "12 tahun",
+        "14 tahun",
+        "16 tahun"
+      ],
+      "answer": "12 tahun",
+      "explanation": "Misalkan umur Budi = B, maka Ani = B + 4. Persamaannya: B + (B + 4) = 28 -> 2B = 24 -> B = 12 tahun."
+    },
+    {
+      "id": 5,
+      "question": "Nilai desimal dari bilangan biner 10110 adalah...",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "26"
+      ],
+      "answer": "22",
+      "explanation": "Konversi biner 10110 ke desimal: (1x16) + (0x8) + (1x4) + (1x2) + (0x1) = 16 + 0 + 4 + 2 + 0 = 22."
+    },
+    {
+      "id": 6,
+      "question": "Sebuah balok bermassa 12 kg (g = 10 m/s^2) diletakkan di atas meja dengan luas bidang sentuh 0,3 m^2. Berapakah tekanan balok terhadap meja?",
+      "options": [
+        "40 Pa",
+        "360 Pa",
+        "400 Pa",
+        "4.000 Pa"
+      ],
+      "answer": "400 Pa",
+      "explanation": "Gaya berat F = m x g = 12 x 10 = 120 N. Tekanan P = F / A = 120 / 0,3 = 400 Pa."
+    },
+    {
+      "id": 7,
+      "question": "Sebuah taman berbentuk persegi panjang berukuran 12 m x 8 m memiliki kolam berbentuk persegi bersisi 4 m di dalamnya. Berapa luas area taman di luar kolam?",
+      "options": [
+        "64 m^2",
+        "80 m^2",
+        "88 m^2",
+        "92 m^2"
+      ],
+      "answer": "80 m^2",
+      "explanation": "Luas taman = 12 x 8 = 96 m^2. Luas kolam = 4 x 4 = 16 m^2. Luas area di luar kolam = 96 - 16 = 80 m^2."
+    },
+    {
+      "id": 8,
+      "question": "Dalam rantai makanan: Padi -> Tikus -> Ular -> Elang. Jika populasi ular menurun drastis akibat perburuan, dampak jangka pendek yang paling mungkin terjadi adalah...",
+      "options": [
+        "Populasi tikus meningkat dan padi menurun",
+        "Populasi tikus dan elang sama-sama meningkat",
+        "Populasi padi meningkat drastis",
+        "Populasi elang tidak terpengaruh sama sekali"
+      ],
+      "answer": "Populasi tikus meningkat dan padi menurun",
+      "explanation": "Berkurangnya ular sebagai predator menyebabkan tikus berkembang pesat, sehingga konsumsi padi oleh tikus meningkat dan padi menurun."
+    },
+    {
+      "id": 9,
+      "question": "Jika A = True dan B = False, apakah hasil evaluasi ekspresi logika: (A and (not B)) or (B and A)?",
+      "options": [
+        "True",
+        "False",
+        "Error",
+        "Null"
+      ],
+      "answer": "True",
+      "explanation": "Karena B = False, maka (not B) = True. Bagian kiri (True and True) bernilai True. Operasi 'or' dengan True menghasilkan True."
+    },
+    {
+      "id": 10,
+      "question": "Mengapa gagang panci logam umumnya dilapisi bahan kayu atau plastik tahan panas?",
+      "options": [
+        "Agar kalor berpindah secara radiasi lebih cepat",
+        "Karena kayu dan plastik adalah isolator penghambat konduksi panas",
+        "Untuk memperbesar massa jenis panci",
+        "Agar panci memantulkan energi listrik"
+      ],
+      "answer": "Karena kayu dan plastik adalah isolator penghambat konduksi panas",
+      "explanation": "Logam adalah konduktor panas yang baik. Pelapis kayu/plastik bertindak sebagai isolator agar panas tidak mudah merambat ke tangan."
+    }
+  ],
+  "level_3": [
+    {
+      "id": 1,
+      "question": "Sebuah fungsi rekursif didefinisikan: f(1) = 2 dan f(n) = 2 * f(n - 1) + 1 untuk n > 1. Berapakah nilai f(5)?",
+      "options": [
+        "31",
+        "45",
+        "47",
+        "63"
+      ],
+      "answer": "47",
+      "explanation": "Hitung bertahap: f(1)=2, f(2)=2(2)+1=5, f(3)=2(5)+1=11, f(4)=2(11)+1=23, f(5)=2(23)+1=47."
+    },
+    {
+      "id": 2,
+      "question": "Di dalam kotak terdapat 4 bola merah dan 6 bola biru. Dua bola diambil satu per satu tanpa pengembalian. Berapa peluang kedua bola yang terambil berwarna merah?",
+      "options": [
+        "2/15",
+        "4/25",
+        "1/5",
+        "6/15"
+      ],
+      "answer": "2/15",
+      "explanation": "Peluang pengambilan pertama merah = 4/10. Setelah 1 bola merah diambil tanpa pengembalian, peluang kedua = 3/9. Hasilnya (4/10) x (3/9) = 12/90 = 2/15."
+    },
+    {
+      "id": 3,
+      "question": "Empat siswa memperoleh nilai ujian berbeda. Rina lebih tinggi dari Sinta. Tono lebih rendah dari Udin, tetapi lebih tinggi dari Rina. Siapakah yang memperoleh nilai tertinggi kedua?",
+      "options": [
+        "Rina",
+        "Sinta",
+        "Tono",
+        "Udin"
+      ],
+      "answer": "Tono",
+      "explanation": "Dari informasi tersebut diperoleh urutan dari tertinggi ke terendah: Udin > Tono > Rina > Sinta. Jadi nilai tertinggi kedua adalah Tono."
+    },
+    {
+      "id": 4,
+      "question": "Bola bermassa 2 kg jatuh bebas dari ketinggian 20 m (g = 10 m/s^2) tanpa gesekan udara. Berapa energi kinetik bola saat berada pada ketinggian 5 m di atas tanah?",
+      "options": [
+        "100 J",
+        "200 J",
+        "300 J",
+        "400 J"
+      ],
+      "answer": "300 J",
+      "explanation": "Energi mekanik awal = m.g.h = 2 x 10 x 20 = 400 J. Pada ketinggian 5 m, EP = 2 x 10 x 5 = 100 J. Dengan kekekalan energi, EK = 400 - 100 = 300 J."
+    },
+    {
+      "id": 5,
+      "question": "Jika hari ini adalah hari Rabu, hari apakah 100 hari yang akan datang?",
+      "options": [
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "answer": "Jumat",
+      "explanation": "Satu minggu terdiri dari 7 hari. Sisa pembagian 100 dibagi 7 adalah 2 (100 = 14 x 7 + 2). Dua hari setelah Rabu adalah Jumat."
+    },
+    {
+      "id": 6,
+      "question": "Kota A dan B berjarak 270 km. Mobil X berangkat dari A pukul 07.00 dengan kecepatan 50 km/jam. Mobil Y berangkat dari B menuju A pukul 08.00 dengan kecepatan 60 km/jam. Pukul berapa mereka berpapasan?",
+      "options": [
+        "09.30",
+        "10.00",
+        "10.30",
+        "11.00"
+      ],
+      "answer": "10.00",
+      "explanation": "Pada 07.00-08.00, mobil X menempuh 50 km sehingga sisa jarak menjadi 220 km. Kecepatan gabungan = 50 + 60 = 110 km/jam. Waktu berpapasan = 220 / 110 = 2 jam setelah 08.00, yaitu pukul 10.00."
+    },
+    {
+      "id": 7,
+      "question": "Sebuah array terurut berisi 1.024 elemen. Setiap langkah algoritma Binary Search membagi ruang pencarian menjadi dua. Berapa kali pembagian untuk menyusutkan ruang pencarian hingga maksimal 1 elemen?",
+      "options": [
+        "8 kali",
+        "10 kali",
+        "32 kali",
+        "512 kali"
+      ],
+      "answer": "10 kali",
+      "explanation": "Karena 2^10 = 1.024, membagi dua ruang pencarian secara berulang sebanyak 10 kali akan menyusutkan 1.024 elemen hingga tepat 1 elemen."
+    },
+    {
+      "id": 8,
+      "question": "Sebuah kapal berlayar 9 km ke utara, lalu 12 km ke timur, dan terakhir 7 km ke utara lagi. Berapa jarak lurus terpendek kapal dari titik awal?",
+      "options": [
+        "18 km",
+        "20 km",
+        "24 km",
+        "28 km"
+      ],
+      "answer": "20 km",
+      "explanation": "Total perpindahan utara = 9 + 7 = 16 km dan ke timur = 12 km. Dengan Teorema Pythagoras: akar(16^2 + 12^2) = akar(256 + 144) = akar(400) = 20 km."
+    },
+    {
+      "id": 9,
+      "question": "Resistor 6 Ohm dan 3 Ohm dirangkai paralel, lalu hasilnya dirangkai seri dengan resistor 4 Ohm dan dihubungkan ke baterai 12 V. Berapa kuat arus total rangkaian?",
+      "options": [
+        "1 A",
+        "2 A",
+        "3 A",
+        "4 A"
+      ],
+      "answer": "2 A",
+      "explanation": "Hambatan paralel Rp = (6 x 3)/(6 + 3) = 2 Ohm. Hambatan total R = 2 + 4 = 6 Ohm. Kuat arus I = V / R = 12 / 6 = 2 A."
+    },
+    {
+      "id": 10,
+      "question": "Berapa banyak bilangan ganjil 3 angka berbeda yang dapat disusun dari angka 1, 2, 3, 4, dan 5?",
+      "options": [
+        "24",
+        "36",
+        "48",
+        "60"
+      ],
+      "answer": "36",
+      "explanation": "Digit satuan harus ganjil (1, 3, atau 5) -> 3 pilihan. Digit ratusan dari sisa 4 angka -> 4 pilihan. Digit puluhan dari sisa 3 angka -> 3 pilihan. Total = 3 x 4 x 3 = 36 bilangan."
+    },
+    {
+      "id": 11,
+      "question": "Dari 40 siswa, 25 menyukai Matematika, 20 menyukai Fisika, dan 5 tidak menyukai keduanya. Berapa siswa yang HANYA menyukai Matematika?",
+      "options": [
+        "10 siswa",
+        "15 siswa",
+        "20 siswa",
+        "25 siswa"
+      ],
+      "answer": "15 siswa",
+      "explanation": "Siswa yang menyukai minimal satu mapel = 40 - 5 = 35. Yang menyukai keduanya = (25 + 20) - 35 = 10. Yang hanya menyukai Matematika = 25 - 10 = 15 siswa."
+    },
+    {
+      "id": 12,
+      "question": "1 liter larutan asam kuat HCl pH 2 dicampur dengan 1 liter larutan HCl pH 4 ([H+] masing-masing 10^-2 M dan 10^-4 M). Mendekati nilai berapakah pH campuran tersebut?",
+      "options": [
+        "Sekitar 2,3",
+        "Tepat 3,0",
+        "Sekitar 3,7",
+        "Sekitar 4,0"
+      ],
+      "answer": "Sekitar 2,3",
+      "explanation": "Total mol H+ = 0,01 + 0,0001 = 0,0101 mol dalam total volume 2 liter, sehingga [H+] = 0,00505 M atau sekitar 5 x 10^-3 M. pH = -log(5 x 10^-3) = 3 - log 5 ≈ 2,3."
+    },
+    {
+      "id": 13,
+      "question": "Suku ke-3 suatu barisan aritmetika adalah 14 dan suku ke-7 adalah 30. Berapakah jumlah 10 suku pertama barisan tersebut?",
+      "options": [
+        "210",
+        "220",
+        "240",
+        "260"
+      ],
+      "answer": "240",
+      "explanation": "Beda b = (30 - 14)/(7 - 3) = 4. Suku pertama a = 14 - 2(4) = 6. Jumlah 10 suku pertama S10 = (10/2) x (2(6) + 9(4)) = 5 x 48 = 240."
+    },
+    {
+      "id": 14,
+      "question": "Diberikan dua bilangan 8-bit: X = 11001010 dan Y = 10101100. Apakah hasil operasi bitwise X XOR Y?",
+      "options": [
+        "10001000",
+        "01100110",
+        "11101110",
+        "01101010"
+      ],
+      "answer": "01100110",
+      "explanation": "Operasi XOR menghasilkan 1 jika dua bit berbeda dan 0 jika sama. Membandingkan tiap bit 11001010 dengan 10101100 menghasilkan 01100110."
+    },
+    {
+      "id": 15,
+      "question": "Harga 2 pena dan 3 buku adalah Rp31.000, sedangkan harga 3 pena dan 2 buku adalah Rp29.000. Jika Roni membeli 1 pena dan 1 buku dengan uang Rp20.000, berapa kembaliannya?",
+      "options": [
+        "Rp6.000",
+        "Rp7.000",
+        "Rp8.000",
+        "Rp9.000"
+      ],
+      "answer": "Rp8.000",
+      "explanation": "Jumlahkan kedua persamaan: 5 pena + 5 buku = Rp60.000, sehingga 1 pena + 1 buku = Rp12.000. Uang kembalian Roni = Rp20.000 - Rp12.000 = Rp8.000."
+    }
+  ]
+}

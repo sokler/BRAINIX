@@ -1,0 +1,38 @@
+{
+  "level_1": {
+    "level_number": 1,
+    "difficulty": "Mudah",
+    "question_count": 5,
+    "time_per_question": 35,
+    "dino_name": "Kesatria",
+    "dino_hp": 100,
+    "dino_damage": 25,
+    "boss_name": "Quiz",
+    "boss_hp": 100,
+    "boss_damage": 25
+  },
+  "level_2": {
+    "level_number": 2,
+    "difficulty": "Menengah",
+    "question_count": 10,
+    "time_per_question": 25,
+    "dino_name": "Kesatria",
+    "dino_hp": 120,
+    "dino_damage": 20,
+    "boss_name": "UTS",
+    "boss_hp": 160,
+    "boss_damage": 30
+  },
+  "level_3": {
+    "level_number": 3,
+    "difficulty": "Sulit",
+    "question_count": 15,
+    "time_per_question": 15,
+    "dino_name": "Kesatria",
+    "dino_hp": 150,
+    "dino_damage": 20,
+    "boss_name": "UAS",
+    "boss_hp": 240,
+    "boss_damage": 35
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "highest_unlocked_level": 2,
+  "completed_levels": [
+    1
+  ],
+  "total_wins": 1,
+  "history": [
+    {
+      "timestamp": "2026-12-13 19:14:56",
+      "level": 1,
+      "status": "VICTORY",
+      "correct": 4,
+      "wrong": 0
+    },
+    {
+      "timestamp": "2026-12-13 19:15:18",
+      "level": 2,
+      "status": "DEFEAT",
+      "correct": 3,
+      "wrong": 4
+    }
+  ]
+}
